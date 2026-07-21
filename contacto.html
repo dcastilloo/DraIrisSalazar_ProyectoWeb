@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de contacto, horario, WhatsApp y ubicación del consultorio de la Dra. Iris Salazar en Magdalena del Mar.">
+  <title>Contacto | Dra. Iris Salazar</title>
+
+  <!-- SEO para buscadores y redes sociales -->
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+  <!-- Reemplazar TU-USUARIO y TU-REPOSITORIO al publicar en GitHub Pages -->
+  <link rel="canonical" href="https://TU-USUARIO.github.io/TU-REPOSITORIO/contacto.html">
+
+  <!-- Open Graph: vista previa en WhatsApp, Facebook y LinkedIn -->
+  <meta property="og:title" content="Contacto y citas | Dra. Iris Salazar">
+  <meta property="og:description" content="Formulario de contacto, horario, WhatsApp y ubicación del consultorio de la Dra. Iris Salazar en Magdalena del Mar.">
+  <meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/img/imagen-compartir.jpg">
+  <meta property="og:image:alt" content="Consultorio odontológico de la Dra. Iris Salazar">
+  <meta property="og:url" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/contacto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contacto y citas | Dra. Iris Salazar">
+  <meta name="twitter:description" content="Formulario de contacto, horario, WhatsApp y ubicación del consultorio de la Dra. Iris Salazar en Magdalena del Mar.">
+  <meta name="twitter:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/img/imagen-compartir.jpg">
+  <!-- Fin SEO -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span class="logo-icono"><i class="bi bi-heart-pulse-fill"></i></span>
+        Dra. Iris Salazar
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-principal" href="#formulario">Reservar cita</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Encabezado -->
+    <header class="page-hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <p class="text-uppercase fw-bold text-success">Contacto</p>
+            <h1>Solicita información o una cita</h1>
+            <p class="lead texto-suave">Completa el formulario y coordina la fecha de atención con el consultorio.</p>
+          </div>
+          <div class="col-lg-6">
+            <img src="img/sonrisa-paciente.jpg" alt="Paciente sonriendo">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container py-3">
+      <nav aria-label="Migas de pan">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Formulario de contacto -->
+    <section class="seccion seccion-clara" id="formulario">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2 class="titulo-seccion">Datos del consultorio</h2>
+
+            <div class="contacto-dato">
+              <i class="bi bi-whatsapp"></i>
+              <div>
+                <strong>WhatsApp</strong><br>
+                <a href="https://wa.me/51904669741" target="_blank" rel="noopener">+51 904 669 741</a>
+              </div>
+            </div>
+
+            <div class="contacto-dato">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <strong>Dirección</strong><br>
+                Calle Roca de Vergallo 493, oficina 1903, Magdalena del Mar.
+              </div>
+            </div>
+
+            <div class="contacto-dato">
+              <i class="bi bi-clock"></i>
+              <div>
+                <strong>Horario</strong><br>
+                Lunes a sábado, con cita previa.
+              </div>
+            </div>
+
+            <button class="btn btn-contorno btn-desplegar" type="button" data-destino="#horarioDetalle">Ver horario completo</button>
+            <div id="horarioDetalle" class="detalle-desplegable">
+              Lunes a sábado: 10:00 a. m. a 9:00 p. m.<br>
+              Domingo: no hay atención.
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form id="formContacto" class="formulario-contacto needs-validation" novalidate>
+              <!-- Alert de confirmación -->
+              <div id="alertaFormulario" class="alert alert-success d-none" role="alert">
+                <i class="bi bi-check-circle me-2"></i>
+                Formulario validado correctamente. Esta demostración no realiza un envío real.
+              </div>
+
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" minlength="3" required>
+                <div class="invalid-feedback">Ingresa tu nombre completo.</div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="correo" name="correo" required>
+                  <div class="invalid-feedback">Ingresa un correo válido.</div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input type="tel" class="form-control" id="telefono" name="telefono" pattern="[0-9+() -]{7,20}" required>
+                  <div class="invalid-feedback">Ingresa un teléfono válido.</div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="asunto" class="form-label">Asunto</label>
+                <select class="form-select" id="asunto" name="asunto" required>
+                  <option value="">Selecciona una opción</option>
+                  <option>Evaluación general</option>
+                  <option>Rehabilitación Oral</option>
+                  <option>Estética Dental</option>
+                  <option>Ortodoncia</option>
+                  <option>Endodoncia</option>
+                  <option>Implantología</option>
+                  <option>Cirugía Maxilofacial</option>
+                </select>
+                <div class="invalid-feedback">Selecciona el motivo de consulta.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" minlength="10" required></textarea>
+                <div class="invalid-feedback">Escribe un mensaje de al menos 10 caracteres.</div>
+              </div>
+
+              <button id="btnEnviar" class="btn btn-principal w-100" type="submit">
+                Enviar solicitud
+                <span class="spinner-border spinner-border-sm ms-2 d-none" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa de Google Maps -->
+    <section class="seccion">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-4">
+            <h2 class="titulo-seccion">Ubicación</h2>
+            <p class="texto-suave">El consultorio se encuentra en Magdalena del Mar, Lima.</p>
+            <a class="btn btn-principal" href="https://www.google.com/maps?q=-12.090842942724874,-77.0596784240198" target="_blank" rel="noopener">
+              Abrir en Google Maps
+            </a>
+          </div>
+          <div class="col-lg-7">
+            <div class="mapa-responsive">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.3110860445145!2d-77.0596784240198!3d-12.090842942724874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c9ab36130f99%3A0x1e52998b28ff6e5!2sProyecto%20Smart%20Oficinas%20Boutique%20%7C%20Abril%20grupo%20inmobiliario!5e0!3m2!1ses!2spe!4v1780711342563!5m2!1ses!2spe" loading="lazy" allowfullscreen title="Mapa del consultorio"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container text-center">
+      <p class="mb-2"><strong>Dra. Iris Salazar - Odontología Integral</strong></p>
+      <p class="mb-0">Magdalena del Mar, Lima | WhatsApp: +51 904 669 741</p>
+    </div>
+  </footer>
+
+  <button class="boton-arriba" type="button" data-bs-toggle="tooltip" data-bs-placement="left" title="Volver al inicio" aria-label="Volver al inicio">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
